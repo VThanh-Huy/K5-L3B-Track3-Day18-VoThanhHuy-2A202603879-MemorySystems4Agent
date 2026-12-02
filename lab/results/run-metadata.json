@@ -1,0 +1,100 @@
+{
+  "recorded_at_utc": "2026-12-02T10:36:42.823509+00:00",
+  "client_date": "2026-12-02",
+  "python_version": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "dependencies": {
+    "pytest": "8.4.2",
+    "python-dotenv": "1.0.1",
+    "tabulate": "0.9.0"
+  },
+  "base_commit": "fab9df1fdb1654067011e421e7fe56078792d5dc",
+  "tested_revision": "Uncommitted working tree; source SHA-256 values below identify tested files.",
+  "source_sha256": {
+    "lab/src/memory_store.py": "ea39a7633926bcb818198ec287ac0292231257d512e8332245f85b1acc8eeffd",
+    "lab/src/agent_baseline.py": "6f5a725df0b9ce590780f4e6be922e8d02a800dd1f727828afb4feac54055a1d",
+    "lab/src/agent_advanced.py": "90f23b732bdc0cd0f6c724df51a9b09a4b5fee6c7a1b7c60e3259b96ab3f69cc",
+    "lab/src/benchmark.py": "b07b950df1d691eba321b66335225312cbfcb971372b2a13f63812891d8112bb",
+    "lab/tests/student/test_advanced_cp3.py": "047852a8e4e62e58252afba1adb0a1ff92c2cd94d45a8b2149ef7ad2e2e65b8d",
+    "lab/tests/student/test_agents.py": "2535da3a2214613b48fa1f494c95bbbe6d2c0f5773883228709b1971935855c6",
+    "lab/tests/student/test_baseline_cp2.py": "3e5c07cbbb252f5b3e2b992cb7cf61af2499b58dc21ea83c5de8c4631f78121c",
+    "lab/tests/student/test_benchmark_cp4.py": "38f6db3b70142af4338f33c359434e8c110c7e3e8f582f39a71a6123534010db",
+    "lab/tests/student/test_memory_cp1.py": "2774886f4937e85fd00633f1f9106e934d4bf5b5605e36950969f5dc212c4ed7"
+  },
+  "benchmark_outputs_identical": true,
+  "runs": [
+    {
+      "log": "frozen.txt",
+      "command": [
+        "D:\\Document_D\\Vin_AI\\K5-L3B-Track3-Day18-VoThanhHuy-2A202603879-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/tools/check_frozen.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-core.txt",
+      "command": [
+        "D:\\Document_D\\Vin_AI\\K5-L3B-Track3-Day18-VoThanhHuy-2A202603879-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/tools/test_lab.py",
+        "lab/tests/autograder",
+        "-q",
+        "--basetemp=.tmp-cp5-core",
+        "-p",
+        "no:cacheprovider",
+        "--tb=short"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-student.txt",
+      "command": [
+        "D:\\Document_D\\Vin_AI\\K5-L3B-Track3-Day18-VoThanhHuy-2A202603879-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/tools/test_lab.py",
+        "lab/tests/student",
+        "-q",
+        "--basetemp=.tmp-cp5-student",
+        "-p",
+        "no:cacheprovider",
+        "--tb=short"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-all.txt",
+      "command": [
+        "D:\\Document_D\\Vin_AI\\K5-L3B-Track3-Day18-VoThanhHuy-2A202603879-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/tools/test_lab.py",
+        "-q",
+        "--basetemp=.tmp-cp5-all",
+        "-p",
+        "no:cacheprovider",
+        "--tb=short"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "benchmark.txt",
+      "command": [
+        "D:\\Document_D\\Vin_AI\\K5-L3B-Track3-Day18-VoThanhHuy-2A202603879-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/src/benchmark.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "benchmark-repeat.txt",
+      "command": [
+        "D:\\Document_D\\Vin_AI\\K5-L3B-Track3-Day18-VoThanhHuy-2A202603879-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/src/benchmark.py"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "log_sha256": {
+    "frozen.txt": "d413890c2805cf8bb179682e9d6a767cfeeb078014a35dcddbd6c80fa5ad148a",
+    "pytest-core.txt": "94080784c5f92c8f51973b7db7f2c9c15374ae6fd3a26c69b56ff673431c6d89",
+    "pytest-student.txt": "8331da7c270e40ab9cf74a64dc452983ef0076a98608460f830b0fb1b877a105",
+    "pytest-all.txt": "5ad067ee34350ac6e20eea47926e3c9b8e7c2b5a3ba5ce3bea4b065ae3ae7354",
+    "benchmark.txt": "1c704866d4f1e12542518dba50132abf3b56b73307fe0134e93b0121281f5727",
+    "benchmark-repeat.txt": "1c704866d4f1e12542518dba50132abf3b56b73307fe0134e93b0121281f5727"
+  }
+}
