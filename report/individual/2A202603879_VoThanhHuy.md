@@ -5,6 +5,7 @@
 - Họ tên theo tên: Võ Thanh Huy
 - MSSV: 2A202603879.
 - Repo: https://github.com/VThanh-Huy/K5-L3B-Track3-Day18-VoThanhHuy-2A202603879-MemorySystems4Agent.
+- Commit code đã kiểm chứng: `dc75ace0caa8e862c6f3fb9d7db97976f988cfb9`.
 - Python, hệ điều hành, lệnh cài đặt và chạy: Windows, PowerShell, Python 3.14.2 trong `.venv`.
 
 ## Thiết kế CP1–CP3
@@ -180,7 +181,7 @@ Tự đánh giá tham khảo, không suy điểm trực tiếp từ số test pa
 | C7 | 10/10 | Đủ sáu chỉ số, công thức và giới hạn rõ ràng |
 | C8 | 10/10 | Recall ngay sau conversation, thread mới, state sạch và output lặp lại |
 | C9 | 5/5 | Bốn test bắt buộc có assertion kết quả và test bổ sung |
-| C10 | 8/10 | Có báo cáo/log thật; chưa có commit nộp cuối và cần đối chiếu tên repo/họ tên |
+| C10 | 8/10 | Có báo cáo, hai bảng benchmark, log chạy thật và khai báo AI; giới hạn heuristic đã được nêu rõ |
 | Tổng bắt buộc | 91/100 | Điểm thực tế do coach/TA đánh giá code, bằng chứng và khả năng giải thích |
 
 ## AI, tài liệu tham khảo và khó khăn
